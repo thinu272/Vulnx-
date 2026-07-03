@@ -1,0 +1,35 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+beanie==1.26.0
+motor==3.5.1
+pymongo==4.8.0
+pydantic==2.9.2
+email-validator==2.2.0
+pydantic-settings==2.5.2
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-multipart==0.0.9
+celery==5.4.0
+redis==5.0.8
+flower==2.0.1
+openpyxl==3.1.5
+reportlab==4.2.2
+pandas==2.2.3
+httpx==0.27.2
+minio==7.2.8
+python-slugify==8.0.4
+slowapi==0.1.9
+emails==0.6
+jinja2==3.1.4
+croniter==2.0.5
+websockets==13.0
+python-dotenv==1.0.1
+pytest==8.3.3
+pytest-asyncio==0.24.0
+mongomock-motor==0.0.34
+gunicorn==23.0.0
+
+# Optional: only needed to enable the OpenVAS/Greenbone scanner against a
+# real GVM instance. Rest of the platform runs fine without it.
+# python-gvm==24.5.0
