@@ -29,7 +29,3 @@ pytest==8.3.3
 pytest-asyncio==0.24.0
 mongomock-motor==0.0.34
 gunicorn==23.0.0
-
-# Optional: only needed to enable the OpenVAS/Greenbone scanner against a
-# real GVM instance. Rest of the platform runs fine without it.
-# python-gvm==24.5.0

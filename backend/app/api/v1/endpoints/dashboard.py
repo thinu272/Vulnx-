@@ -4,7 +4,6 @@ to minimise frontend round-trips.
 """
 from datetime import datetime, timedelta
 from collections import defaultdict
-
 from fastapi import APIRouter, Depends
 from app.core.security import get_current_user, CurrentUser
 from app.models.scan import Scan, ScanStatus
